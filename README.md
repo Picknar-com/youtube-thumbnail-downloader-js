@@ -1,7 +1,5 @@
 # youtube-thumbnail-downloader-js
 
-# YouTube Thumbnail Downloader (JavaScript)
-
 A lightweight JavaScript utility to extract all available YouTube thumbnail sizes from a video URL.
 
 This project demonstrates how YouTube thumbnail URLs are structured and how to retrieve them without using the YouTube API.
@@ -32,7 +30,7 @@ This script extracts the VIDEO_ID and generates all available thumbnail links.
 
 For a ready-to-use version with preview and download options:
 
-👉 https://picknar.com/youtube-thumbnail-downloader/
+👉 [YouTube Thumbnail Downloader](https://picknar.com/)
 
 ## 📄 License
 
